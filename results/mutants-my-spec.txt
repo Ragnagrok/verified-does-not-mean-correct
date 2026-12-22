@@ -1,0 +1,24 @@
+original                 proofs check  broken: -
+place-refuses-exact      proofs check  broken: Reference
+place-no-check           proofs fail   broken: FreeNeverNegative, StockMovesOnlyByReceiveAndShip, Reference
+place-ignores-reserved   proofs fail   broken: FreeNeverNegative, Reference
+place-reserves-twice     proofs fail   broken: FreeNeverNegative, ReservedIsPlaced, Reference
+place-empty              proofs check  broken: Reference
+place-names-last         proofs check (after a one-line repair)  broken: Reference
+place-fails-but-places   proofs fail   broken: ReservedIsPlaced, StockMovesOnlyByReceiveAndShip, ErrorsChangeNothing, Reference
+ship-keeps-reserved      proofs fail   broken: FreeNeverNegative, ReservedIsPlaced, Reference
+ship-keeps-stock         proofs fail   broken: StockMovesOnlyByReceiveAndShip, Reference
+ship-draft               proofs fail   broken: ReservedIsPlaced, StockMovesOnlyByReceiveAndShip, Reference
+ship-stays-placed        proofs fail   broken: ReservedIsPlaced, Reference
+cancel-keeps-reserved    proofs fail   broken: ReservedIsPlaced, Reference
+cancel-shipped           proofs fail   broken: FinishedOrdersStay, Reference
+cancel-draft-refused     proofs check (after a one-line repair)  broken: Reference
+add-to-placed            proofs fail   broken: ReservedIsPlaced, StockMovesOnlyByReceiveAndShip, Reference
+add-no-merge             proofs check  broken: Reference
+add-replaces             proofs check  broken: Reference
+add-unknown-product      proofs check  broken: Reference
+receive-unknown          proofs check  broken: Reference
+receive-all              proofs fail   broken: StockMovesOnlyByReceiveAndShip, Reference
+order-number             proofs check  broken: Reference
+product-resets           proofs fail   broken: FreeNeverNegative, StockMovesOnlyByReceiveAndShip, Reference
+does-nothing             proofs fail   broken: StockMovesOnlyByReceiveAndShip, Reference

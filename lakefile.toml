@@ -1,0 +1,9 @@
+name = "shop"
+defaultTargets = ["Shop"]
+
+[[lean_lib]]
+name = "Shop"
+
+[[lean_exe]]
+name = "check"
+root = "Shop.Check"
